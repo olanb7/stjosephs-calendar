@@ -9,7 +9,7 @@ X-WR-TIMEZONE:Europe/London
 BEGIN:VEVENT
 UID:stjosephsps-aff9540c486c9e70f6ff992edaa23920@olanb7
 SEQUENCE:0
-DTSTAMP:20261209T194753
+DTSTAMP:20261210T214641
 DTSTART;TZID=Europe/London:20261204T090000
 DTEND;TZID=Europe/London:20261204T150000
 SUMMARY:Festive Friday 1
@@ -19,7 +19,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stjosephsps-ceddbf8534234b75fcf7a0b32e58ca34@olanb7
 SEQUENCE:0
-DTSTAMP:20261209T194753
+DTSTAMP:20261210T214641
 DTSTART;TZID=Europe/London:20261208T093000
 DTEND;TZID=Europe/London:20261208T103000
 SUMMARY:P1&2 Christmas Show
@@ -29,7 +29,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stjosephsps-2f6d01ee66a6cf7d31f964f1a2fcecdb@olanb7
 SEQUENCE:0
-DTSTAMP:20261209T194753
+DTSTAMP:20261210T214641
 DTSTART;TZID=Europe/London:20261211T090000
 DTEND;TZID=Europe/London:20261211T150000
 SUMMARY:Festive Friday 2
@@ -39,7 +39,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stjosephsps-f8f7451d361b16f3172a8f74b2fce29a@olanb7
 SEQUENCE:0
-DTSTAMP:20261209T194753
+DTSTAMP:20261210T214641
 DTSTART;TZID=Europe/London:20261215T103000
 DTEND;TZID=Europe/London:20261215T113000
 SUMMARY:P3&4 Christmas Show
@@ -49,7 +49,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stjosephsps-926be23e13fca995f65ae2cfc285c6f8@olanb7
 SEQUENCE:0
-DTSTAMP:20261209T194753
+DTSTAMP:20261210T214641
 DTSTART;TZID=Europe/London:20261217T110000
 DTEND;TZID=Europe/London:20261217T120000
 SUMMARY:P5-7 Carol Service
@@ -57,9 +57,21 @@ DESCRIPTION:More info: https://www.stjosephsps.co.uk/Calendar
 URL;VALUE=URI:https://www.stjosephsps.co.uk/Calendar
 END:VEVENT
 BEGIN:VEVENT
+UID:stjosephsps-8b8b8e6d908bb6caa0655da080221f59@olanb7
+SEQUENCE:0
+DTSTAMP:20261210T214641
+DTSTART;TZID=Europe/London:20261217T114500
+DTEND;TZID=Europe/London:20261217T130000
+SUMMARY:Christmas Dinner for Pupils
+DESCRIPTION:Pupil Christmas Dinner will be served on Thursday 17th Decembe
+ r Please book and pay on ParentPay\n\nMore info: https://www.stjosephsps.c
+ o.uk/Calendar
+URL;VALUE=URI:https://www.stjosephsps.co.uk/Calendar
+END:VEVENT
+BEGIN:VEVENT
 UID:stjosephsps-c6ad252a2c1b00f2c73c39f47d2adfcb@olanb7
 SEQUENCE:0
-DTSTAMP:20261209T194753
+DTSTAMP:20261210T214641
 DTSTART;TZID=Europe/London:20261218T090000
 DTEND;TZID=Europe/London:20261218T150000
 SUMMARY:Festive Friday 3
@@ -67,9 +79,20 @@ DESCRIPTION:More info: https://www.stjosephsps.co.uk/Calendar
 URL;VALUE=URI:https://www.stjosephsps.co.uk/Calendar
 END:VEVENT
 BEGIN:VEVENT
+UID:stjosephsps-fcbfdddcbfa91ed1151de95b533e0043@olanb7
+SEQUENCE:0
+DTSTAMP:20261210T214641
+DTSTART;TZID=Europe/London:20261218T090000
+DTEND;TZID=Europe/London:20261218T150000
+SUMMARY:PTA Raffle today
+DESCRIPTION:The PTA Raffle will take place today\n\nMore info: https://www
+ .stjosephsps.co.uk/Calendar
+URL;VALUE=URI:https://www.stjosephsps.co.uk/Calendar
+END:VEVENT
+BEGIN:VEVENT
 UID:stjosephsps-235eb5fcc8e07ce0820d831a4c044c3f@olanb7
 SEQUENCE:0
-DTSTAMP:20261209T194753
+DTSTAMP:20261210T214641
 DTSTART;TZID=Europe/London:20261222T120000
 DTEND;TZID=Europe/London:20261222T120000
 SUMMARY:End of Term 1
@@ -78,14 +101,472 @@ DESCRIPTION:12.00pm finish\n\nMore info: https://www.stjosephsps.co.uk/Cal
 URL;VALUE=URI:https://www.stjosephsps.co.uk/Calendar
 END:VEVENT
 BEGIN:VEVENT
+UID:stjosephsps-26ff95b3db2af47ec324393ec62b8479@olanb7
+SEQUENCE:0
+DTSTAMP:20261210T214641
+DTSTART;TZID=Europe/London:20261223T090000
+DTEND;TZID=Europe/London:20270103T150000
+SUMMARY:School Closed
+DESCRIPTION:Christmas Holidays\n\nMore info: https://www.stjosephsps.co.uk
+ /Calendar
+URL;VALUE=URI:https://www.stjosephsps.co.uk/Calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:stjosephsps-da7782682aeeec1881fb1d4ef014f0dd@olanb7
+SEQUENCE:0
+DTSTAMP:20261210T214641
+DTSTART;TZID=Europe/London:20261225T090000
+DTEND;TZID=Europe/London:20261225T150000
+SUMMARY:Merry Christmas Everyone!
+DESCRIPTION:More info: https://www.stjosephsps.co.uk/Calendar
+URL;VALUE=URI:https://www.stjosephsps.co.uk/Calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:stjosephsps-e40e6215bf71f05d9b41744053d20064@olanb7
+SEQUENCE:0
+DTSTAMP:20261210T214641
+DTSTART;TZID=Europe/London:20270104T090000
+DTEND;TZID=Europe/London:20270104T150000
+SUMMARY:Teachers Return
+DESCRIPTION:Staff Development Day No pupils Pupils return tomorrow\n\nMore
+  info: https://www.stjosephsps.co.uk/Calendar
+URL;VALUE=URI:https://www.stjosephsps.co.uk/Calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:stjosephsps-01fdeefeea9dc9de770b4b62713e59c0@olanb7
+SEQUENCE:0
+DTSTAMP:20261210T214641
+DTSTART;TZID=Europe/London:20270105T090000
+DTEND;TZID=Europe/London:20270105T150000
+SUMMARY:Star of Term 2
+DESCRIPTION:Pupils return at the usual time for the start of term 2 Normal
+  school day\n\nMore info: https://www.stjosephsps.co.uk/Calendar
+URL;VALUE=URI:https://www.stjosephsps.co.uk/Calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:stjosephsps-8493858872a22b48e576b0b42c1bf64a@olanb7
+SEQUENCE:0
+DTSTAMP:20261210T214641
+DTSTART;TZID=Europe/London:20270116T173000
+DTEND;TZID=Europe/London:20270116T183000
+SUMMARY:Confirmation Service of Light
+DESCRIPTION:Service of Light in St Colmcille's Church at 5.30pm Mass Bring
+  your baptismal candle if you can find it. We have spares if you can't.\n\
+ nMore info: https://www.stjosephsps.co.uk/Calendar
+URL;VALUE=URI:https://www.stjosephsps.co.uk/Calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:stjosephsps-45bb85e77ce658b2f9e7237b03229c46@olanb7
+SEQUENCE:0
+DTSTAMP:20261210T214641
+DTSTART;TZID=Europe/London:20270123T090000
+DTEND;TZID=Europe/London:20270123T150000
+SUMMARY:SEAG Results issued to Parents
+DESCRIPTION:More info: https://www.stjosephsps.co.uk/Calendar
+URL;VALUE=URI:https://www.stjosephsps.co.uk/Calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:stjosephsps-1b377519172755300708945c3cee9ab0@olanb7
+SEQUENCE:0
+DTSTAMP:20261210T214641
+DTSTART;TZID=Europe/London:20270125T090000
+DTEND;TZID=Europe/London:20270125T150000
+SUMMARY:SCHOOL CLOSED for pupils
+DESCRIPTION:Transform ED day\n\nMore info: https://www.stjosephsps.co.uk/C
+ alendar
+URL;VALUE=URI:https://www.stjosephsps.co.uk/Calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:stjosephsps-f763543953b5059810b969c7c1fa6a58@olanb7
+SEQUENCE:0
+DTSTAMP:20261210T214641
+DTSTART;TZID=Europe/London:20270126T190000
+DTEND;TZID=Europe/London:20270126T193000
+SUMMARY:Confession Parents Meeting in Parochial Hall
+DESCRIPTION:Meeting for parents of pupils making their First Confession\n\
+ nMore info: https://www.stjosephsps.co.uk/Calendar
+URL;VALUE=URI:https://www.stjosephsps.co.uk/Calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:stjosephsps-5e182d27b726275ce12f8fbf02a1ae2a@olanb7
+SEQUENCE:0
+DTSTAMP:20261210T214641
+DTSTART;TZID=Europe/London:20270127T180000
+DTEND;TZID=Europe/London:20270127T200000
+SUMMARY:BOG Meeting
+DESCRIPTION:More info: https://www.stjosephsps.co.uk/Calendar
+URL;VALUE=URI:https://www.stjosephsps.co.uk/Calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:stjosephsps-7c5eb6d6d38bd012eeb87a799ce791df@olanb7
+SEQUENCE:0
+DTSTAMP:20261210T214641
+DTSTART;TZID=Europe/London:20270128T110000
+DTEND;TZID=Europe/London:20270128T130000
+SUMMARY:Confirmation Day
+DESCRIPTION:Bishop attending St Colmcille's Church - arrive by 10.30am\n\n
+ More info: https://www.stjosephsps.co.uk/Calendar
+URL;VALUE=URI:https://www.stjosephsps.co.uk/Calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:stjosephsps-6d846af3f4a18cf6f6dcb7b46d096479@olanb7
+SEQUENCE:0
+DTSTAMP:20261210T214641
+DTSTART;TZID=Europe/London:20270130T173000
+DTEND;TZID=Europe/London:20270130T183000
+SUMMARY:First Confession Enrolment Mass
+DESCRIPTION:In St Colmcille's Church\n\nMore info: https://www.stjosephsps
+ .co.uk/Calendar
+URL;VALUE=URI:https://www.stjosephsps.co.uk/Calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:stjosephsps-50ed3d69be217253e59a02bbc15f1eb2@olanb7
+SEQUENCE:0
+DTSTAMP:20261210T214641
+DTSTART;TZID=Europe/London:20270201T090000
+DTEND;TZID=Europe/London:20270205T150000
+SUMMARY:Catholic Schools Week
+DESCRIPTION:More info: https://www.stjosephsps.co.uk/Calendar
+URL;VALUE=URI:https://www.stjosephsps.co.uk/Calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:stjosephsps-59c67c8d1a6081eddfe1cd3b5bcbb188@olanb7
+SEQUENCE:0
+DTSTAMP:20261210T214641
+DTSTART;TZID=Europe/London:20270203T093000
+DTEND;TZID=Europe/London:20270203T103000
+SUMMARY:Mass to celebrate Catholic Schools Week
+DESCRIPTION:St Colmcille's Church\n\nMore info: https://www.stjosephsps.co
+ .uk/Calendar
+URL;VALUE=URI:https://www.stjosephsps.co.uk/Calendar
+END:VEVENT
+BEGIN:VEVENT
 UID:stjosephsps-ad0aaf83b7746379caffddc6ec29ca16@olanb7
 SEQUENCE:0
-DTSTAMP:20261209T194753
+DTSTAMP:20261210T214641
 DTSTART;TZID=Europe/London:20270204T090000
 DTEND;TZID=Europe/London:20270204T150000
 SUMMARY:Crazy Hair Day
 DESCRIPTION:Normal Uniform to be worn.\n\nMore info: https://www.stjosephs
  ps.co.uk/Calendar
+URL;VALUE=URI:https://www.stjosephsps.co.uk/Calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:stjosephsps-8ffd5d6567c0c22bff26698466e23038@olanb7
+SEQUENCE:0
+DTSTAMP:20261210T214641
+DTSTART;TZID=Europe/London:20270205T100000
+DTEND;TZID=Europe/London:20270205T113000
+SUMMARY:Grandparents Day
+DESCRIPTION:Meet in the Parochial Hall Meet in the Hall for tea and entert
+ ainment before visiting your grandchild in the school. Let us know if mobi
+ lity is a problem and we'll bring your grandchild to you!\n\nMore info: ht
+ tps://www.stjosephsps.co.uk/Calendar
+URL;VALUE=URI:https://www.stjosephsps.co.uk/Calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:stjosephsps-36b9878998e4eeff266f6a9f2b530255@olanb7
+SEQUENCE:0
+DTSTAMP:20261210T214641
+DTSTART;TZID=Europe/London:20270208T090000
+DTEND;TZID=Europe/London:20270214T150000
+SUMMARY:Mid Term Break
+DESCRIPTION:School Closed for All\n\nMore info: https://www.stjosephsps.co
+ .uk/Calendar
+URL;VALUE=URI:https://www.stjosephsps.co.uk/Calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:stjosephsps-7a84b389ae0aed7bc11f61e94446484b@olanb7
+SEQUENCE:0
+DTSTAMP:20261210T214641
+DTSTART;TZID=Europe/London:20270223T150000
+DTEND;TZID=Europe/London:20270225T170000
+SUMMARY:Parent Teacher Drop In Meetings
+DESCRIPTION:All meetings in the PE Hall Please note - these are now subjec
+ t to Action Short of Strike Being Resolved Subject to resolution of Action
+  Short of Strike\n\nMore info: https://www.stjosephsps.co.uk/Calendar
+URL;VALUE=URI:https://www.stjosephsps.co.uk/Calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:stjosephsps-29509ee96352e0c7c0c72d2e13a37088@olanb7
+SEQUENCE:0
+DTSTAMP:20261210T214641
+DTSTART;TZID=Europe/London:20270304T130000
+DTEND;TZID=Europe/London:20270304T150000
+SUMMARY:First Confession Day
+DESCRIPTION:In St Colmcille's Church\n\nMore info: https://www.stjosephsps
+ .co.uk/Calendar
+URL;VALUE=URI:https://www.stjosephsps.co.uk/Calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:stjosephsps-55f09aeca67482fff8707f42846c9fbd@olanb7
+SEQUENCE:0
+DTSTAMP:20261210T214641
+DTSTART;TZID=Europe/London:20270305T090000
+DTEND;TZID=Europe/London:20270305T202700
+SUMMARY:World Book Day
+DESCRIPTION:Dress Up for World Book Day Special Assembly\n\nMore info: htt
+ ps://www.stjosephsps.co.uk/Calendar
+URL;VALUE=URI:https://www.stjosephsps.co.uk/Calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:stjosephsps-5852a1fc41e9af8193cb1be9a75eb362@olanb7
+SEQUENCE:0
+DTSTAMP:20261210T214641
+DTSTART;TZID=Europe/London:20270307T090000
+DTEND;TZID=Europe/London:20270307T190000
+SUMMARY:Peace Proms Event
+DESCRIPTION:In SSE Arena Times TBC\n\nMore info: https://www.stjosephsps.c
+ o.uk/Calendar
+URL;VALUE=URI:https://www.stjosephsps.co.uk/Calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:stjosephsps-01c5faf901569921b2ad468f2965a813@olanb7
+SEQUENCE:0
+DTSTAMP:20261210T214641
+DTSTART;TZID=Europe/London:20270311T084500
+DTEND;TZID=Europe/London:20270311T093000
+SUMMARY:Coffee Morning in the school hall
+DESCRIPTION:School of Sanctuary Coffee Morning in our school hall\n\nMore 
+ info: https://www.stjosephsps.co.uk/Calendar
+URL;VALUE=URI:https://www.stjosephsps.co.uk/Calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:stjosephsps-3f25b292836e1140d8b30a9fd0adfd9d@olanb7
+SEQUENCE:0
+DTSTAMP:20261210T214641
+DTSTART;TZID=Europe/London:20270317T090000
+DTEND;TZID=Europe/London:20270317T150000
+SUMMARY:St Patrick's Day - SCHOOL CLOSED
+DESCRIPTION:More info: https://www.stjosephsps.co.uk/Calendar
+URL;VALUE=URI:https://www.stjosephsps.co.uk/Calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:stjosephsps-5482f7cb9d7d71fa0debe48b37050f5d@olanb7
+SEQUENCE:0
+DTSTAMP:20261210T214641
+DTSTART;TZID=Europe/London:20270319T090000
+DTEND;TZID=Europe/London:20270319T150000
+SUMMARY:Feast of St Joseph
+DESCRIPTION:More info: https://www.stjosephsps.co.uk/Calendar
+URL;VALUE=URI:https://www.stjosephsps.co.uk/Calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:stjosephsps-68f22b10eadb7810739684dc39ea735c@olanb7
+SEQUENCE:0
+DTSTAMP:20261210T214641
+DTSTART;TZID=Europe/London:20270323T090000
+DTEND;TZID=Europe/London:20270323T150000
+SUMMARY:Trocaire Bring and Buy Sale
+DESCRIPTION:For pupils\n\nMore info: https://www.stjosephsps.co.uk/Calenda
+ r
+URL;VALUE=URI:https://www.stjosephsps.co.uk/Calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:stjosephsps-f6fb4b60b4d19992f6e6fc8124c1694b@olanb7
+SEQUENCE:0
+DTSTAMP:20261210T214641
+DTSTART;TZID=Europe/London:20270324T120000
+DTEND;TZID=Europe/London:20270324T150000
+SUMMARY:School Closes for Easter
+DESCRIPTION:12 noon finish for the Easter Holidays\n\nMore info: https://w
+ ww.stjosephsps.co.uk/Calendar
+URL;VALUE=URI:https://www.stjosephsps.co.uk/Calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:stjosephsps-dbd4caf8d8c7197126831782b97ffa70@olanb7
+SEQUENCE:0
+DTSTAMP:20261210T214641
+DTSTART;TZID=Europe/London:20270325T090000
+DTEND;TZID=Europe/London:20270403T140000
+SUMMARY:Easter Holidays
+DESCRIPTION:More info: https://www.stjosephsps.co.uk/Calendar
+URL;VALUE=URI:https://www.stjosephsps.co.uk/Calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:stjosephsps-a05e75b31d88b77d87900b2c9d67dbe1@olanb7
+SEQUENCE:0
+DTSTAMP:20261210T214641
+DTSTART;TZID=Europe/London:20270328T080000
+DTEND;TZID=Europe/London:20270328T140000
+SUMMARY:Easter Sunday
+DESCRIPTION:More info: https://www.stjosephsps.co.uk/Calendar
+URL;VALUE=URI:https://www.stjosephsps.co.uk/Calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:stjosephsps-86a039dc21e1b5dcf2234abdb3810c7f@olanb7
+SEQUENCE:0
+DTSTAMP:20261210T214641
+DTSTART;TZID=Europe/London:20270405T080000
+DTEND;TZID=Europe/London:20270405T140000
+SUMMARY:Term 3 Begins
+DESCRIPTION:More info: https://www.stjosephsps.co.uk/Calendar
+URL;VALUE=URI:https://www.stjosephsps.co.uk/Calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:stjosephsps-e0b2d9275bc059e1b56b53a940e32987@olanb7
+SEQUENCE:0
+DTSTAMP:20261210T214641
+DTSTART;TZID=Europe/London:20270430T080000
+DTEND;TZID=Europe/London:20270430T140000
+SUMMARY:14 Marathon Challenge
+DESCRIPTION:More info: https://www.stjosephsps.co.uk/Calendar
+URL;VALUE=URI:https://www.stjosephsps.co.uk/Calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:stjosephsps-e11afb38bc4ea2ab02131a3ba3cb546c@olanb7
+SEQUENCE:0
+DTSTAMP:20261210T214641
+DTSTART;TZID=Europe/London:20270502T080000
+DTEND;TZID=Europe/London:20270502T140000
+SUMMARY:Belfast Marathon
+DESCRIPTION:More info: https://www.stjosephsps.co.uk/Calendar
+URL;VALUE=URI:https://www.stjosephsps.co.uk/Calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:stjosephsps-af24081bc26c6783058a1610cd301775@olanb7
+SEQUENCE:0
+DTSTAMP:20261210T214641
+DTSTART;TZID=Europe/London:20270503T080000
+DTEND;TZID=Europe/London:20270503T140000
+SUMMARY:Bank Holiday. School Closed
+DESCRIPTION:School closed for early May Bank Holiday\n\nMore info: https:/
+ /www.stjosephsps.co.uk/Calendar
+URL;VALUE=URI:https://www.stjosephsps.co.uk/Calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:stjosephsps-3378f55bc24798dd498351b58196daf8@olanb7
+SEQUENCE:0
+DTSTAMP:20261210T214641
+DTSTART;TZID=Europe/London:20270504T080000
+DTEND;TZID=Europe/London:20270504T140000
+SUMMARY:School Closed for Pupils
+DESCRIPTION:TransformEd - staff training day\n\nMore info: https://www.stj
+ osephsps.co.uk/Calendar
+URL;VALUE=URI:https://www.stjosephsps.co.uk/Calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:stjosephsps-41205047c0b2c68bd6466596fa23bb2d@olanb7
+SEQUENCE:0
+DTSTAMP:20261210T214641
+DTSTART;TZID=Europe/London:20270508T100000
+DTEND;TZID=Europe/London:20270508T120000
+SUMMARY:First Communion Day
+DESCRIPTION:More info: https://www.stjosephsps.co.uk/Calendar
+URL;VALUE=URI:https://www.stjosephsps.co.uk/Calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:stjosephsps-06ac0e9d31d7af640ef75d776e85ce55@olanb7
+SEQUENCE:0
+DTSTAMP:20261210T214641
+DTSTART;TZID=Europe/London:20270521T080000
+DTEND;TZID=Europe/London:20270521T140000
+SUMMARY:Diversity Day
+DESCRIPTION:More info: https://www.stjosephsps.co.uk/Calendar
+URL;VALUE=URI:https://www.stjosephsps.co.uk/Calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:stjosephsps-b947df07f5210504cc31eb497451c3c7@olanb7
+SEQUENCE:0
+DTSTAMP:20261210T214641
+DTSTART;TZID=Europe/London:20270526T080000
+DTEND;TZID=Europe/London:20270528T140000
+SUMMARY:School Closed - Staff Development
+DESCRIPTION:More info: https://www.stjosephsps.co.uk/Calendar
+URL;VALUE=URI:https://www.stjosephsps.co.uk/Calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:stjosephsps-1aa631aad3b6c434c311d92104ea9ad4@olanb7
+SEQUENCE:0
+DTSTAMP:20261210T214641
+DTSTART;TZID=Europe/London:20270531T080000
+DTEND;TZID=Europe/London:20270531T140000
+SUMMARY:School Closed - Bank Holiday
+DESCRIPTION:More info: https://www.stjosephsps.co.uk/Calendar
+URL;VALUE=URI:https://www.stjosephsps.co.uk/Calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:stjosephsps-a73eaad4d6a98a479a4a88ca0bebac5e@olanb7
+SEQUENCE:0
+DTSTAMP:20261210T214641
+DTSTART;TZID=Europe/London:20270603T074500
+DTEND;TZID=Europe/London:20270603T083000
+SUMMARY:Coffee Morning in the school hall
+DESCRIPTION:Schools of Sanctuary\n\nMore info: https://www.stjosephsps.co.
+ uk/Calendar
+URL;VALUE=URI:https://www.stjosephsps.co.uk/Calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:stjosephsps-8c11f8905874d7c7af51938293754fe6@olanb7
+SEQUENCE:0
+DTSTAMP:20261210T214641
+DTSTART;TZID=Europe/London:20270603T080000
+DTEND;TZID=Europe/London:20270603T140000
+SUMMARY:Sports day - P1-P3
+DESCRIPTION:More info: https://www.stjosephsps.co.uk/Calendar
+URL;VALUE=URI:https://www.stjosephsps.co.uk/Calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:stjosephsps-78b6a948a84bd1fef50a3f8073759728@olanb7
+SEQUENCE:0
+DTSTAMP:20261210T214641
+DTSTART;TZID=Europe/London:20270604T080000
+DTEND;TZID=Europe/London:20270604T140000
+SUMMARY:Sports day - P4 - P7
+DESCRIPTION:At Dundela FC 10am start\n\nMore info: https://www.stjosephsps
+ .co.uk/Calendar
+URL;VALUE=URI:https://www.stjosephsps.co.uk/Calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:stjosephsps-a4a293a4d0dcdfb6e0f9963742b0d2c0@olanb7
+SEQUENCE:0
+DTSTAMP:20261210T214641
+DTSTART;TZID=Europe/London:20270615T083000
+DTEND;TZID=Europe/London:20270615T140000
+SUMMARY:Leavers Play
+DESCRIPTION:Date TBC\n\nMore info: https://www.stjosephsps.co.uk/Calendar
+URL;VALUE=URI:https://www.stjosephsps.co.uk/Calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:stjosephsps-0f2c61bfd833bc5a44cb9f5bbee0020c@olanb7
+SEQUENCE:0
+DTSTAMP:20261210T214641
+DTSTART;TZID=Europe/London:20270624T083000
+DTEND;TZID=Europe/London:20270624T093000
+SUMMARY:Leavers Mass
+DESCRIPTION:In St Colmcille's\n\nMore info: https://www.stjosephsps.co.uk/
+ Calendar
+URL;VALUE=URI:https://www.stjosephsps.co.uk/Calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:stjosephsps-5ef9ac43818449f07f76330ebf81c187@olanb7
+SEQUENCE:0
+DTSTAMP:20261210T214641
+DTSTART;TZID=Europe/London:20270624T170000
+DTEND;TZID=Europe/London:20270624T180000
+SUMMARY:Leavers Disco
+DESCRIPTION:In Playground\n\nMore info: https://www.stjosephsps.co.uk/Cale
+ ndar
+URL;VALUE=URI:https://www.stjosephsps.co.uk/Calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:stjosephsps-0bfe618caa6ac60323e67e58bf65b88b@olanb7
+SEQUENCE:0
+DTSTAMP:20261210T214641
+DTSTART;TZID=Europe/London:20270630T080000
+DTEND;TZID=Europe/London:20270630T110000
+SUMMARY:Last day of Term
+DESCRIPTION:More info: https://www.stjosephsps.co.uk/Calendar
+URL;VALUE=URI:https://www.stjosephsps.co.uk/Calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:stjosephsps-124095edc3892440a705153c59984a70@olanb7
+SEQUENCE:0
+DTSTAMP:20261210T214641
+DTSTART;TZID=Europe/London:20270701T080000
+DTEND;TZID=Europe/London:20270801T140000
+SUMMARY:Summer Holidays
+DESCRIPTION:More info: https://www.stjosephsps.co.uk/Calendar
 URL;VALUE=URI:https://www.stjosephsps.co.uk/Calendar
 END:VEVENT
 X-WR-CALNAME:St Joseph's Primary School Calendar
